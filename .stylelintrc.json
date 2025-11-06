@@ -1,0 +1,27 @@
+{
+  "extends": [
+    "stylelint-config-standard",
+    "stylelint-config-tailwindcss",
+    "stylelint-config-prettier"
+  ],
+  "plugins": ["stylelint-order", "stylelint-config-rational-order"],
+  "rules": {
+    "block-no-empty": true,
+    "declaration-block-no-duplicate-properties": true,
+    "selector-pseudo-element-colon-notation": "double",
+    "order/properties-alphabetical-order": null,
+    "plugin/rational-order": [true, { "border-in-box-model": false }],
+    "at-rule-no-unknown": [
+      true,
+      {
+        "ignoreAtRules": [
+          "tailwind",
+          "apply",
+          "variants",
+          "responsive",
+          "screen"
+        ]
+      }
+    ]
+  }
+}
